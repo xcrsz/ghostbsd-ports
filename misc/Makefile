@@ -6,6 +6,7 @@
     SUBDIR += R-cran-xfun
     SUBDIR += aclgen
     SUBDIR += actiona
+    SUBDIR += adiak
     SUBDIR += adios2
     SUBDIR += aichat
     SUBDIR += air
@@ -49,12 +50,14 @@
     SUBDIR += chmlib
     SUBDIR += chrono
     SUBDIR += cinnamon-translations
+    SUBDIR += claude-code
     SUBDIR += cldr-emoji-annotation
     SUBDIR += clex
     SUBDIR += clifm
     SUBDIR += cloc
     SUBDIR += clpbar
     SUBDIR += code2prompt
+    SUBDIR += codex
     SUBDIR += colortail
     SUBDIR += coloursum
     SUBDIR += colwide
@@ -76,6 +79,7 @@
     SUBDIR += cpp-mcp
     SUBDIR += cpuid
     SUBDIR += crosti
+    SUBDIR += crush
     SUBDIR += cryptoballot
     SUBDIR += cs
     SUBDIR += cstream
@@ -159,11 +163,14 @@
     SUBDIR += gedkeeper
     SUBDIR += geekcode
     SUBDIR += gershwin-globaldefaults
+    SUBDIR += gemini-cli
     SUBDIR += getopt
     SUBDIR += ggml
     SUBDIR += ghostbsd-pkg-conf
     SUBDIR += ghostbsd-update-scripts
     SUBDIR += gimp-help-en
+    SUBDIR += github-copilot-cli
+    SUBDIR += github-copilot-language-server
     SUBDIR += gkrellm-gamma
     SUBDIR += gkrellm-xkb
     SUBDIR += gkrellmbgchg2
@@ -197,6 +204,7 @@
     SUBDIR += hulgalugha
     SUBDIR += hwdata
     SUBDIR += hxtools
+    SUBDIR += hyprqt6engine
     SUBDIR += ignition-fuel-tools
     SUBDIR += iio-oscilloscope
     SUBDIR += imerge
@@ -292,6 +300,7 @@
     SUBDIR += molequeue
     SUBDIR += mtx
     SUBDIR += najitool
+    SUBDIR += nanocoder
     SUBDIR += navi
     SUBDIR += ncnn
     SUBDIR += netron
@@ -499,6 +508,7 @@
     SUBDIR += py-mem0ai
     SUBDIR += py-mffpy
     SUBDIR += py-mixpanel
+    SUBDIR += py-ml-collections
     SUBDIR += py-mmcv
     SUBDIR += py-mmdet
     SUBDIR += py-mmengine
@@ -538,10 +548,13 @@
     SUBDIR += py-pyfiglet
     SUBDIR += py-pykml
     SUBDIR += py-pymatreader
+    SUBDIR += py-pyowm
     SUBDIR += py-pypatent
     SUBDIR += py-pyprind
     SUBDIR += py-pyqir
+    SUBDIR += py-python-crc
     SUBDIR += py-python-geohash
+    SUBDIR += py-python-pygtrie
     SUBDIR += py-python-utils
     SUBDIR += py-pytorch
     SUBDIR += py-pytorch-lightning
@@ -602,6 +615,7 @@
     SUBDIR += quantum++
     SUBDIR += quary
     SUBDIR += radio_datetime_analyzer
+    SUBDIR += raja
     SUBDIR += randomx
     SUBDIR += rash
     SUBDIR += raspberrypi-gpioshutdown
@@ -631,6 +645,7 @@
     SUBDIR += rubygem-rabbit
     SUBDIR += rubygem-vpim
     SUBDIR += rump
+    SUBDIR += rustlings
     SUBDIR += ruut
     SUBDIR += schilytools
     SUBDIR += sdformat

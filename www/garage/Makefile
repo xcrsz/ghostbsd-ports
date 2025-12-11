@@ -1,5 +1,5 @@
 PORTNAME=	garage
-DISTVERSION=	1.2.0
+DISTVERSION=	2.1.0
 PORTREVISION=	1
 CATEGORIES=	www
 MASTER_SITES=	https://git.deuxfleurs.fr/Deuxfleurs/${PORTNAME}/archive/v${PORTVERSION}.tar.gz?dummy=/

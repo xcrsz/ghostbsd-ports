@@ -1,5 +1,5 @@
-TIMESTAMP = 1758430671
-SHA256 (go/sysutils_elephant/elephant-v1.0.7/v1.0.7.mod) = 272874130a90b2beac5b65820bf759b9a1f2b29dbd9d4347aaf0410dfddf5a76
-SIZE (go/sysutils_elephant/elephant-v1.0.7/v1.0.7.mod) = 965
-SHA256 (go/sysutils_elephant/elephant-v1.0.7/v1.0.7.zip) = b9346b9beb810f14cb1f45b9897cdbf71d704b7733d52b33bc478ee40632d05a
-SIZE (go/sysutils_elephant/elephant-v1.0.7/v1.0.7.zip) = 7127758
+TIMESTAMP = 1763878299
+SHA256 (go/sysutils_elephant/elephant-v2.16.1/v2.16.1.mod) = c79c4ffab3eaf73014f4dfb3b90ec56ce6f744d77c60409183f800c6bef8bd5a
+SIZE (go/sysutils_elephant/elephant-v2.16.1/v2.16.1.mod) = 2451
+SHA256 (go/sysutils_elephant/elephant-v2.16.1/v2.16.1.zip) = ae27d35171ed6a1fa6e29de831a4b6de2fd6c4ece07f61d8f1ef7b8ea13c7d13
+SIZE (go/sysutils_elephant/elephant-v2.16.1/v2.16.1.zip) = 7565458

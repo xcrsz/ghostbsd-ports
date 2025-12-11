@@ -1,5 +1,5 @@
-TIMESTAMP = 1758393549
-SHA256 (go/sysutils_k9s/k9s-v0.50.12/v0.50.12.mod) = 59cfce8c617edcdc9c9a229c6d3858698e35817b78c77915f48b059be4028aef
-SIZE (go/sysutils_k9s/k9s-v0.50.12/v0.50.12.mod) = 20660
-SHA256 (go/sysutils_k9s/k9s-v0.50.12/v0.50.12.zip) = f1c05366f73c1404b317b2d0b0debc4ddff1c654c9d5698f1342e36a21c82d08
-SIZE (go/sysutils_k9s/k9s-v0.50.12/v0.50.12.zip) = 7492827
+TIMESTAMP = 1760979387
+SHA256 (go/sysutils_k9s/k9s-v0.50.16/v0.50.16.mod) = c8825db48271a395c379703317a099ff1ed7759f30816e87b562f72e11e44ff1
+SIZE (go/sysutils_k9s/k9s-v0.50.16/v0.50.16.mod) = 20758
+SHA256 (go/sysutils_k9s/k9s-v0.50.16/v0.50.16.zip) = 3dfb5fb55511d0ad30af853bc29a906679b7cc0d347a138aff914615bad9ec6b
+SIZE (go/sysutils_k9s/k9s-v0.50.16/v0.50.16.zip) = 7501915

@@ -1,5 +1,5 @@
-TIMESTAMP = 1757473287
-SHA256 (go/shells_carapace/carapace-v1.5.0/v1.5.0.mod) = f6b957a438b5cee5b6aea463bdc86416a93be33deb823341cbad7b36941b15ad
-SIZE (go/shells_carapace/carapace-v1.5.0/v1.5.0.mod) = 670
-SHA256 (go/shells_carapace/carapace-v1.5.0/v1.5.0.zip) = 148877b09bd68e62b61936a36091e6b984e4ffd36cf40a69c10c6b165959dc18
-SIZE (go/shells_carapace/carapace-v1.5.0/v1.5.0.zip) = 22259726
+TIMESTAMP = 1763538960
+SHA256 (go/shells_carapace/carapace-v1.5.5/v1.5.5.mod) = af2695ab67ab12002757b931fef5c420fbeb9b813260630527a3e340a9b160c6
+SIZE (go/shells_carapace/carapace-v1.5.5/v1.5.5.mod) = 828
+SHA256 (go/shells_carapace/carapace-v1.5.5/v1.5.5.zip) = 6575e3a85a793b77f9566c40df826af810cc3c4d17c14cbbd17fa382378705e0
+SIZE (go/shells_carapace/carapace-v1.5.5/v1.5.5.zip) = 22497188

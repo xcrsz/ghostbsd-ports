@@ -1,5 +1,5 @@
-TIMESTAMP = 1757541625
-SHA256 (go/net_k6/k6-v1.2.3/v1.2.3.mod) = 50935e629f9184ccc89cca5576744e7ac1cd5ad144fe6f3aa2f064b5715c81a7
-SIZE (go/net_k6/k6-v1.2.3/v1.2.3.mod) = 4835
-SHA256 (go/net_k6/k6-v1.2.3/v1.2.3.zip) = 7a151262814943519f4d1d659645f550cfce3b280dc056503708bdb07f0e0303
-SIZE (go/net_k6/k6-v1.2.3/v1.2.3.zip) = 2553294
+TIMESTAMP = 1763850453
+SHA256 (go/net_k6/k6-v1.4.1/v1.4.1.mod) = 7de70dcef56a712ee5f3b9564b2c15c69b38bcd5d2f53fcd8008f9fe516b0185
+SIZE (go/net_k6/k6-v1.4.1/v1.4.1.mod) = 4783
+SHA256 (go/net_k6/k6-v1.4.1/v1.4.1.zip) = 5556d61dc3787a77c79123a85d992837042566a086e81e05f04cbfd41d12d063
+SIZE (go/net_k6/k6-v1.4.1/v1.4.1.zip) = 2589217

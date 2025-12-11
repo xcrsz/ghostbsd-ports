@@ -1,5 +1,5 @@
-TIMESTAMP = 1752653730
-SHA256 (go/x11_kitty/kitty-v0.42.2/v0.42.2.mod) = 0771bc71a0d5ab1ff09ab8d5e647ffa38e63de41971f7fb6cd3929e42914af46
-SIZE (go/x11_kitty/kitty-v0.42.2/v0.42.2.mod) = 1480
-SHA256 (go/x11_kitty/kitty-v0.42.2/v0.42.2.zip) = f915262b6afdd2d1bc70b46446efa330be6e4a864efd9f5d3c10c43186b827a4
-SIZE (go/x11_kitty/kitty-v0.42.2/v0.42.2.zip) = 10218438
+TIMESTAMP = 1762498491
+SHA256 (go/x11_kitty/kitty-v0.44.0/v0.44.0.mod) = 4919d81d2c864c20fbc8dfee1802b4b9b122a3e9858266a6b1168bb0f17dd963
+SIZE (go/x11_kitty/kitty-v0.44.0/v0.44.0.mod) = 1593
+SHA256 (go/x11_kitty/kitty-v0.44.0/v0.44.0.zip) = 74e8c6f60f19b4c5ad7543a069e87bcd3b3ba38e0942d0ef274e64d74b1e6f88
+SIZE (go/x11_kitty/kitty-v0.44.0/v0.44.0.zip) = 10300592

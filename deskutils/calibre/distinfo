@@ -1,7 +1,7 @@
-TIMESTAMP = 1757066888
-SHA256 (calibre/calibre-8.10.0.tar.xz) = 0720d4a05f42e4513c66543fccfe07e376fdfb3508b206a1e7f14ee66b57b0c5
-SIZE (calibre/calibre-8.10.0.tar.xz) = 45171736
-SHA256 (calibre/kovidgoyal-calibre-translations-9cc1de1_GH0.tar.gz) = ebc6be54f4bed5f38284bd57138b6a33622cf9e1d7e0642c77c6b74a700f4f07
-SIZE (calibre/kovidgoyal-calibre-translations-9cc1de1_GH0.tar.gz) = 75421589
-SHA256 (calibre/LibreOffice-dictionaries-f092998_GH0.tar.gz) = fb1e77a49ba926346834e66775e6694c083e94db00b6765a8cdcd69cd3b8b465
-SIZE (calibre/LibreOffice-dictionaries-f092998_GH0.tar.gz) = 117698670
+TIMESTAMP = 1763707242
+SHA256 (calibre/calibre-8.15.0.tar.xz) = 5a7bfe4bfe1a8de6eef3bf91fa97edf4a6bffec0f5d92b07ebed675d5c7f5eb4
+SIZE (calibre/calibre-8.15.0.tar.xz) = 45759104
+SHA256 (calibre/kovidgoyal-calibre-translations-2e95674_GH0.tar.gz) = d7764042e8a720e2dfdaa1caeb9aa1dda01bbfff218fe50c6cde91390c4570df
+SIZE (calibre/kovidgoyal-calibre-translations-2e95674_GH0.tar.gz) = 76410015
+SHA256 (calibre/LibreOffice-dictionaries-fe49c66_GH0.tar.gz) = 853820725a77733d89eecfcda412e2bf40d416a477e6b4e67ff40f0cf369bd59
+SIZE (calibre/LibreOffice-dictionaries-fe49c66_GH0.tar.gz) = 117703774
